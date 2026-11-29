@@ -1,0 +1,30 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Upload & output (file besar)
+*uploads
+static/outputs/
+*.avi
+*.mp4
+*.mov
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Lain-lain
+*stubs
+logs/
+scratch/
+
+# OAuth sensitive files
+client_secret.json
+youtube_token.json
+token*.json
